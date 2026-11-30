@@ -1,31 +1,57 @@
 {
-  "fetchedAt": "2026-11-23T07:41:32.613Z",
+  "fetchedAt": "2026-11-30T08:25:34.065Z",
   "projects": [
     {
-      "slug": "windoalls",
-      "title": "windoalls",
-      "tagline": "Everything, from the Windows terminal - track and restore AI coding sessions across terminal tabs, reboots and crashes.",
+      "slug": "assistant-hub",
+      "title": "Assistant Hub",
+      "tagline": "A personal agent hub that every project and tool reports into: tickets the owner closes, agents launched in one keystroke, and a morning news briefing.",
+      "description": "A desktop drawer, a phone page and an MCP server over one ledger. Agent sessions, background jobs and the other projects on this site report into it as tickets; nothing counts as done until the owner confirms it.\n\nThe console side: one keystroke opens a ticket's own terminal with Claude Code or Codex already briefed on it, puts it away when the agent is done, and resumes the same conversation later, on this machine or from another one. windoalls and visual-impression grew out of it to keep track of which terminal holds which conversation.\n\nAround it: a morning digital news briefing that scans hundreds of sources, files the day's stories under the topics being followed with short summaries, and turns a story into a reading item or a ticket; AI usage and quota at a glance; the machine's own vital signs; calendar capture from a screenshot; and page and booking watchers that report back.",
       "track": "tool",
       "status": "active",
       "repo": {
         "owner": "GeniusPudding",
-        "name": "windoalls",
+        "name": "puddings-personal-assistant",
         "private": true
       },
       "topics": [],
-      "links": [],
+      "links": [
+        {
+          "label": "windoalls",
+          "href": "/projects/windoalls"
+        },
+        {
+          "label": "visual-impression",
+          "href": "/projects/visual-impression"
+        }
+      ],
       "featured": false,
+      "core": true,
+      "connects": [
+        "paperfact",
+        "mapetite",
+        "windoalls",
+        "visual-impression",
+        "kaikou-claude",
+        "clip-claude",
+        "listen-claude",
+        "streetperformermaster",
+        "reprise-studio",
+        "virtual-embryo-challenge",
+        "cataract-vision-lab",
+        "surgeryocr",
+        "san11-smart-ai"
+      ],
       "activity": {
-        "stars": 1,
+        "stars": 0,
         "openIssues": 0,
-        "defaultBranch": "master",
-        "pushedAt": "2026-11-22T15:55:17Z",
-        "weeklyCommits": 18,
+        "defaultBranch": "main",
+        "pushedAt": "2026-11-30T07:22:11Z",
+        "weeklyCommits": 11,
         "latestCommit": {
-          "sha": "c39326f",
-          "url": "https://github.com/GeniusPudding/windoalls/commit/c39326f9aebab2c682705f801986312742027efc",
-          "message": "attenssion: the strip stays over fullscreen browsers and video players",
-          "date": "2026-11-22T15:55:14Z"
+          "sha": "e7072e8",
+          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/e7072e8676bdfe2dc578c448fc1abcb2aa021a47",
+          "message": "event-radar: read NTU COOL through `ntucool events --json`",
+          "date": "2026-11-30T07:22:05Z"
         }
       }
     },
@@ -82,17 +108,75 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "master",
-        "pushedAt": "2026-11-22T14:45:19Z",
-        "weeklyCommits": 141,
+        "pushedAt": "2026-11-30T02:15:42Z",
+        "weeklyCommits": 15,
         "latestCommit": {
-          "sha": "33fa1e6",
-          "url": "https://github.com/puddings-world/Paperfact/commit/33fa1e63c17e27e0566d4afd3e7c8b14f09b9d3c",
-          "message": "Distinguish active Drive transfers from idle checks and retries",
-          "date": "2026-11-22T14:44:57Z",
+          "sha": "5cc4023",
+          "url": "https://github.com/puddings-world/Paperfact/commit/5cc40230310eae95e017bac08f8c2662890d357f",
+          "message": "Keep personal sync status visible when returning to the reader",
+          "date": "2026-11-30T02:15:40Z",
           "branch": "develop/0.5"
         }
       },
       "pinned": 5
+    },
+    {
+      "slug": "windoalls",
+      "title": "windoalls",
+      "tagline": "Everything, from the Windows terminal - track and restore AI coding sessions across terminal tabs, reboots and crashes.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "windoalls",
+        "private": true
+      },
+      "topics": [],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 1,
+        "openIssues": 0,
+        "defaultBranch": "master",
+        "pushedAt": "2026-11-24T17:01:45Z",
+        "weeklyCommits": 2,
+        "latestCommit": {
+          "sha": "d9dc873",
+          "url": "https://github.com/GeniusPudding/windoalls/commit/d9dc8739b6c6dcec3d00fbc14a2c62fa01acf2b7",
+          "message": "attenssion: a lamp that asks, looked at and left unanswered, lights again",
+          "date": "2026-11-24T17:01:43Z"
+        }
+      }
+    },
+    {
+      "slug": "mapetite",
+      "title": "mapetite",
+      "tagline": "Browser extension that curates food places on top of Google Maps, synced two-way with Google saved lists.",
+      "track": "side",
+      "status": "active",
+      "repo": {
+        "owner": "puddings-world",
+        "name": "mapetite",
+        "private": true
+      },
+      "topics": [
+        "product"
+      ],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "main",
+        "pushedAt": "2026-11-23T08:06:01Z",
+        "weeklyCommits": 0,
+        "latestCommit": {
+          "sha": "80852c8",
+          "url": "https://github.com/puddings-world/mapetite/commit/80852c88f8e9c290208e18ef588c8a34f40f4045",
+          "message": "Fold the tag panel and condition rows with a key; find a tag by typing",
+          "date": "2026-11-23T08:05:58Z"
+        }
+      }
     },
     {
       "slug": "clip-claude",
@@ -124,60 +208,6 @@
         }
       },
       "pinned": 3
-    },
-    {
-      "slug": "assistant-hub",
-      "title": "Assistant Hub",
-      "tagline": "A personal agent hub that every project and tool reports into: tickets the owner closes, agents launched in one keystroke, and a morning news briefing.",
-      "description": "A desktop drawer, a phone page and an MCP server over one ledger. Agent sessions, background jobs and the other projects on this site report into it as tickets; nothing counts as done until the owner confirms it.\n\nThe console side: one keystroke opens a ticket's own terminal with Claude Code or Codex already briefed on it, puts it away when the agent is done, and resumes the same conversation later, on this machine or from another one. windoalls and visual-impression grew out of it to keep track of which terminal holds which conversation.\n\nAround it: a morning digital news briefing that scans hundreds of sources, files the day's stories under the topics being followed with short summaries, and turns a story into a reading item or a ticket; AI usage and quota at a glance; the machine's own vital signs; calendar capture from a screenshot; and page and booking watchers that report back.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "puddings-personal-assistant",
-        "private": true
-      },
-      "topics": [],
-      "links": [
-        {
-          "label": "windoalls",
-          "href": "/projects/windoalls"
-        },
-        {
-          "label": "visual-impression",
-          "href": "/projects/visual-impression"
-        }
-      ],
-      "featured": false,
-      "core": true,
-      "connects": [
-        "paperfact",
-        "mapetite",
-        "windoalls",
-        "visual-impression",
-        "kaikou-claude",
-        "clip-claude",
-        "listen-claude",
-        "streetperformermaster",
-        "reprise-studio",
-        "virtual-embryo-challenge",
-        "cataract-vision-lab",
-        "surgeryocr",
-        "san11-smart-ai"
-      ],
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "main",
-        "pushedAt": "2026-11-22T03:55:58Z",
-        "weeklyCommits": 5,
-        "latestCommit": {
-          "sha": "f9d973a",
-          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/f9d973aca227c2d761fce59f4bfaf8cf3849a19c",
-          "message": "Site manifest: centre of the world map, linked development lines",
-          "date": "2026-11-22T03:55:58Z"
-        }
-      }
     },
     {
       "slug": "san11-smart-ai",
@@ -223,7 +253,7 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-11-22T03:41:07Z",
-        "weeklyCommits": 1,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "b574f78",
           "url": "https://github.com/GeniusPudding/san11-smart-ai/commit/b574f78e4dccc3c21a53bfa2673173a1d7fe34c2",
@@ -251,42 +281,12 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-11-21T18:47:04Z",
-        "weeklyCommits": 25,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "a989a44",
           "url": "https://github.com/GeniusPudding/virtual-embryo-challenge/commit/a989a44eac20b147300eed2a5f027fa2143e3fe7",
           "message": "Final entries: recipes as uploaded, docs/final.md method report, README result section; place --geometry-types",
           "date": "2026-11-21T18:46:59Z"
-        }
-      }
-    },
-    {
-      "slug": "mapetite",
-      "title": "mapetite",
-      "tagline": "Browser extension that curates food places on top of Google Maps, synced two-way with Google saved lists.",
-      "track": "side",
-      "status": "active",
-      "repo": {
-        "owner": "puddings-world",
-        "name": "mapetite",
-        "private": true
-      },
-      "topics": [
-        "product"
-      ],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "main",
-        "pushedAt": "2026-11-21T17:14:33Z",
-        "weeklyCommits": 6,
-        "latestCommit": {
-          "sha": "45b27f6",
-          "url": "https://github.com/puddings-world/mapetite/commit/45b27f6fbefb417ff75d9972bf952e1ab69749e3",
-          "message": "The AI tagger no longer fills 情境, 氛圍 or 用餐形式",
-          "date": "2026-11-21T17:14:30Z"
         }
       }
     },
@@ -305,11 +305,11 @@
       "links": [],
       "featured": false,
       "activity": {
-        "stars": 1,
+        "stars": 0,
         "openIssues": 0,
         "defaultBranch": "master",
         "pushedAt": "2026-11-20T03:16:28Z",
-        "weeklyCommits": 1,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "197d948",
           "url": "https://github.com/GeniusPudding/visual-impression/commit/197d948273d0c87f2e34ff85bea6ec14b82ba655",
@@ -757,7 +757,7 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-11-18T18:36:05Z",
-        "weeklyCommits": 2,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "f262926",
           "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/f2629269edd5e875021a7b6ccc712cbd83a863b0",
