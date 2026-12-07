@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T08:25:34.065Z",
+  "fetchedAt": "2026-12-07T08:15:31.976Z",
   "projects": [
     {
       "slug": "assistant-hub",
@@ -45,13 +45,13 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "main",
-        "pushedAt": "2026-11-30T07:22:11Z",
-        "weeklyCommits": 11,
+        "pushedAt": "2026-12-06T10:00:31Z",
+        "weeklyCommits": 7,
         "latestCommit": {
-          "sha": "e7072e8",
-          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/e7072e8676bdfe2dc578c448fc1abcb2aa021a47",
-          "message": "event-radar: read NTU COOL through `ntucool events --json`",
-          "date": "2026-11-30T07:22:05Z"
+          "sha": "5a54dfc",
+          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/5a54dfc0b25436266c713855c42c0538ec9a0e94",
+          "message": "assistant-hub: reviews report what the background agents did; a weekly project review",
+          "date": "2026-12-02T04:32:36Z"
         }
       }
     },
@@ -108,45 +108,17 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "master",
-        "pushedAt": "2026-11-30T02:15:42Z",
+        "pushedAt": "2026-12-06T09:28:58Z",
         "weeklyCommits": 15,
         "latestCommit": {
-          "sha": "5cc4023",
-          "url": "https://github.com/puddings-world/Paperfact/commit/5cc40230310eae95e017bac08f8c2662890d357f",
-          "message": "Keep personal sync status visible when returning to the reader",
-          "date": "2026-11-30T02:15:40Z",
+          "sha": "5d9873a",
+          "url": "https://github.com/puddings-world/Paperfact/commit/5d9873a91a7c23610e4e333c037e745f4a591385",
+          "message": "Distinguish revoked Drive grants and verify sync across separate online sessions",
+          "date": "2026-12-06T09:28:55Z",
           "branch": "develop/0.5"
         }
       },
       "pinned": 5
-    },
-    {
-      "slug": "windoalls",
-      "title": "windoalls",
-      "tagline": "Everything, from the Windows terminal - track and restore AI coding sessions across terminal tabs, reboots and crashes.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "windoalls",
-        "private": true
-      },
-      "topics": [],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 1,
-        "openIssues": 0,
-        "defaultBranch": "master",
-        "pushedAt": "2026-11-24T17:01:45Z",
-        "weeklyCommits": 2,
-        "latestCommit": {
-          "sha": "d9dc873",
-          "url": "https://github.com/GeniusPudding/windoalls/commit/d9dc8739b6c6dcec3d00fbc14a2c62fa01acf2b7",
-          "message": "attenssion: a lamp that asks, looked at and left unanswered, lights again",
-          "date": "2026-11-24T17:01:43Z"
-        }
-      }
     },
     {
       "slug": "mapetite",
@@ -168,13 +140,75 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "main",
-        "pushedAt": "2026-11-23T08:06:01Z",
+        "pushedAt": "2026-12-05T04:40:10Z",
+        "weeklyCommits": 9,
+        "latestCommit": {
+          "sha": "c0af07c",
+          "url": "https://github.com/puddings-world/mapetite/commit/c0af07c11b2622fe33e245a6db0ae3d14326645e",
+          "message": "One 在哪裡 for 至腹 and 推新",
+          "date": "2026-12-05T04:40:08Z"
+        }
+      }
+    },
+    {
+      "slug": "visual-impression",
+      "title": "visual-impression",
+      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "visual-impression",
+        "private": false
+      },
+      "topics": [],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "master",
+        "pushedAt": "2026-12-04T09:00:56Z",
+        "weeklyCommits": 1,
+        "latestCommit": {
+          "sha": "c0b6770",
+          "url": "https://github.com/GeniusPudding/visual-impression/commit/c0b67705dcafb1242c4414f1b84050198c34ede7",
+          "message": "0.4.5: tick only what was open when the window last closed, and stop offering conversations that are still running",
+          "date": "2026-12-04T09:00:52Z"
+        },
+        "latestRelease": {
+          "tag": "v0.4.5",
+          "name": "v0.4.5",
+          "date": "2026-12-04T09:01:00Z",
+          "url": "https://github.com/GeniusPudding/visual-impression/releases/tag/v0.4.5"
+        }
+      }
+    },
+    {
+      "slug": "windoalls",
+      "title": "windoalls",
+      "tagline": "Everything, from the Windows terminal - track and restore AI coding sessions across terminal tabs, reboots and crashes.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "windoalls",
+        "private": true
+      },
+      "topics": [],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 1,
+        "openIssues": 0,
+        "defaultBranch": "master",
+        "pushedAt": "2026-11-24T17:01:45Z",
         "weeklyCommits": 0,
         "latestCommit": {
-          "sha": "80852c8",
-          "url": "https://github.com/puddings-world/mapetite/commit/80852c88f8e9c290208e18ef588c8a34f40f4045",
-          "message": "Fold the tag panel and condition rows with a key; find a tag by typing",
-          "date": "2026-11-23T08:05:58Z"
+          "sha": "d9dc873",
+          "url": "https://github.com/GeniusPudding/windoalls/commit/d9dc8739b6c6dcec3d00fbc14a2c62fa01acf2b7",
+          "message": "attenssion: a lamp that asks, looked at and left unanswered, lights again",
+          "date": "2026-11-24T17:01:43Z"
         }
       }
     },
@@ -287,34 +321,6 @@
           "url": "https://github.com/GeniusPudding/virtual-embryo-challenge/commit/a989a44eac20b147300eed2a5f027fa2143e3fe7",
           "message": "Final entries: recipes as uploaded, docs/final.md method report, README result section; place --geometry-types",
           "date": "2026-11-21T18:46:59Z"
-        }
-      }
-    },
-    {
-      "slug": "visual-impression",
-      "title": "visual-impression",
-      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "visual-impression",
-        "private": false
-      },
-      "topics": [],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "master",
-        "pushedAt": "2026-11-20T03:16:28Z",
-        "weeklyCommits": 0,
-        "latestCommit": {
-          "sha": "197d948",
-          "url": "https://github.com/GeniusPudding/visual-impression/commit/197d948273d0c87f2e34ff85bea6ec14b82ba655",
-          "message": "A window opened for 開工 shows the restore picker at once, without the conversation it is resuming",
-          "date": "2026-11-20T03:16:25Z"
         }
       }
     },
@@ -756,13 +762,13 @@
         "stars": 1,
         "openIssues": 0,
         "defaultBranch": "main",
-        "pushedAt": "2026-11-18T18:36:05Z",
-        "weeklyCommits": 0,
+        "pushedAt": "2026-12-03T14:06:50Z",
+        "weeklyCommits": 1,
         "latestCommit": {
-          "sha": "f262926",
-          "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/f2629269edd5e875021a7b6ccc712cbd83a863b0",
-          "message": "Exercise Vent exclusion in CI with a generated instrument panel",
-          "date": "2026-11-18T18:36:03Z"
+          "sha": "cb290a9",
+          "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/cb290a915dc6b4ce4c46461054f7f295498c8848",
+          "message": "Replace default Machine 1/2 OCR with PP-OCRv6 Tiny RGB ONNX bundle",
+          "date": "2026-12-03T14:05:48Z"
         }
       }
     },
