@@ -1,60 +1,6 @@
 {
-  "fetchedAt": "2026-12-07T08:15:31.976Z",
+  "fetchedAt": "2026-12-14T14:08:43.621Z",
   "projects": [
-    {
-      "slug": "assistant-hub",
-      "title": "Assistant Hub",
-      "tagline": "A personal agent hub that every project and tool reports into: tickets the owner closes, agents launched in one keystroke, and a morning news briefing.",
-      "description": "A desktop drawer, a phone page and an MCP server over one ledger. Agent sessions, background jobs and the other projects on this site report into it as tickets; nothing counts as done until the owner confirms it.\n\nThe console side: one keystroke opens a ticket's own terminal with Claude Code or Codex already briefed on it, puts it away when the agent is done, and resumes the same conversation later, on this machine or from another one. windoalls and visual-impression grew out of it to keep track of which terminal holds which conversation.\n\nAround it: a morning digital news briefing that scans hundreds of sources, files the day's stories under the topics being followed with short summaries, and turns a story into a reading item or a ticket; AI usage and quota at a glance; the machine's own vital signs; calendar capture from a screenshot; and page and booking watchers that report back.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "puddings-personal-assistant",
-        "private": true
-      },
-      "topics": [],
-      "links": [
-        {
-          "label": "windoalls",
-          "href": "/projects/windoalls"
-        },
-        {
-          "label": "visual-impression",
-          "href": "/projects/visual-impression"
-        }
-      ],
-      "featured": false,
-      "core": true,
-      "connects": [
-        "paperfact",
-        "mapetite",
-        "windoalls",
-        "visual-impression",
-        "kaikou-claude",
-        "clip-claude",
-        "listen-claude",
-        "streetperformermaster",
-        "reprise-studio",
-        "virtual-embryo-challenge",
-        "cataract-vision-lab",
-        "surgeryocr",
-        "san11-smart-ai"
-      ],
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "main",
-        "pushedAt": "2026-12-06T10:00:31Z",
-        "weeklyCommits": 7,
-        "latestCommit": {
-          "sha": "5a54dfc",
-          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/5a54dfc0b25436266c713855c42c0538ec9a0e94",
-          "message": "assistant-hub: reviews report what the background agents did; a weekly project review",
-          "date": "2026-12-02T04:32:36Z"
-        }
-      }
-    },
     {
       "slug": "paperfact",
       "title": "Paperfact",
@@ -106,19 +52,107 @@
       ],
       "activity": {
         "stars": 0,
-        "openIssues": 0,
+        "openIssues": 1,
         "defaultBranch": "master",
-        "pushedAt": "2026-12-06T09:28:58Z",
-        "weeklyCommits": 15,
+        "pushedAt": "2026-12-13T11:19:24Z",
+        "weeklyCommits": 1,
         "latestCommit": {
-          "sha": "5d9873a",
-          "url": "https://github.com/puddings-world/Paperfact/commit/5d9873a91a7c23610e4e333c037e745f4a591385",
-          "message": "Distinguish revoked Drive grants and verify sync across separate online sessions",
-          "date": "2026-12-06T09:28:55Z",
+          "sha": "52a8ca8",
+          "url": "https://github.com/puddings-world/Paperfact/commit/52a8ca83296febbdce98c8d25179eaed1e3713cf",
+          "message": "Rotate interrupted Drive transfers so later lists can sync on short connections",
+          "date": "2026-12-13T11:19:03Z",
           "branch": "develop/0.5"
         }
       },
       "pinned": 5
+    },
+    {
+      "slug": "visual-impression",
+      "title": "visual-impression",
+      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "visual-impression",
+        "private": false
+      },
+      "topics": [],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "master",
+        "pushedAt": "2026-12-10T07:34:33Z",
+        "weeklyCommits": 4,
+        "latestCommit": {
+          "sha": "31d9906",
+          "url": "https://github.com/GeniusPudding/visual-impression/commit/31d99060206a927aacdef8fabd1983f07e3813e9",
+          "message": "0.4.9: the hand-off link starts Antigravity, and its last reply is shown",
+          "date": "2026-12-10T07:34:31Z"
+        },
+        "latestRelease": {
+          "tag": "v0.4.5",
+          "name": "v0.4.5",
+          "date": "2026-12-04T09:01:00Z",
+          "url": "https://github.com/GeniusPudding/visual-impression/releases/tag/v0.4.5"
+        }
+      }
+    },
+    {
+      "slug": "assistant-hub",
+      "title": "Assistant Hub",
+      "tagline": "A personal agent hub that every project and tool reports into: tickets the owner closes, agents launched in one keystroke, and a morning news briefing.",
+      "description": "A desktop drawer, a phone page and an MCP server over one ledger. Agent sessions, background jobs and the other projects on this site report into it as tickets; nothing counts as done until the owner confirms it.\n\nThe console side: one keystroke opens a ticket's own terminal with Claude Code or Codex already briefed on it, puts it away when the agent is done, and resumes the same conversation later, on this machine or from another one. windoalls and visual-impression grew out of it to keep track of which terminal holds which conversation.\n\nAround it: a morning digital news briefing that scans hundreds of sources, files the day's stories under the topics being followed with short summaries, and turns a story into a reading item or a ticket; AI usage and quota at a glance; the machine's own vital signs; calendar capture from a screenshot; and page and booking watchers that report back.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "puddings-personal-assistant",
+        "private": true
+      },
+      "topics": [],
+      "links": [
+        {
+          "label": "windoalls",
+          "href": "/projects/windoalls"
+        },
+        {
+          "label": "visual-impression",
+          "href": "/projects/visual-impression"
+        }
+      ],
+      "featured": false,
+      "core": true,
+      "connects": [
+        "paperfact",
+        "mapetite",
+        "windoalls",
+        "visual-impression",
+        "kaikou-claude",
+        "clip-claude",
+        "listen-claude",
+        "streetperformermaster",
+        "reprise-studio",
+        "virtual-embryo-challenge",
+        "cataract-vision-lab",
+        "surgeryocr",
+        "san11-smart-ai"
+      ],
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-06T10:00:31Z",
+        "weeklyCommits": 0,
+        "latestCommit": {
+          "sha": "5a54dfc",
+          "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/5a54dfc0b25436266c713855c42c0538ec9a0e94",
+          "message": "assistant-hub: reviews report what the background agents did; a weekly project review",
+          "date": "2026-12-02T04:32:36Z"
+        }
+      }
     },
     {
       "slug": "mapetite",
@@ -141,46 +175,12 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-12-05T04:40:10Z",
-        "weeklyCommits": 9,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "c0af07c",
           "url": "https://github.com/puddings-world/mapetite/commit/c0af07c11b2622fe33e245a6db0ae3d14326645e",
           "message": "One 在哪裡 for 至腹 and 推新",
           "date": "2026-12-05T04:40:08Z"
-        }
-      }
-    },
-    {
-      "slug": "visual-impression",
-      "title": "visual-impression",
-      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "visual-impression",
-        "private": false
-      },
-      "topics": [],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "master",
-        "pushedAt": "2026-12-04T09:00:56Z",
-        "weeklyCommits": 1,
-        "latestCommit": {
-          "sha": "c0b6770",
-          "url": "https://github.com/GeniusPudding/visual-impression/commit/c0b67705dcafb1242c4414f1b84050198c34ede7",
-          "message": "0.4.5: tick only what was open when the window last closed, and stop offering conversations that are still running",
-          "date": "2026-12-04T09:00:52Z"
-        },
-        "latestRelease": {
-          "tag": "v0.4.5",
-          "name": "v0.4.5",
-          "date": "2026-12-04T09:01:00Z",
-          "url": "https://github.com/GeniusPudding/visual-impression/releases/tag/v0.4.5"
         }
       }
     },
@@ -763,7 +763,7 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-12-03T14:06:50Z",
-        "weeklyCommits": 1,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "cb290a9",
           "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/cb290a915dc6b4ce4c46461054f7f295498c8848",
