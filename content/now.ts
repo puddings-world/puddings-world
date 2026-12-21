@@ -22,65 +22,73 @@ export type NowItem = {
 };
 
 export const now = {
-  updated: "2026-11-22",
+  updated: "2026-11-30",
   items: [
     {
-      title: "Paperfact",
-      projects: ["paperfact"],
-      note: "I'm building **Paperfact, a desktop reader that turns any paper into a guided reading session**: AI commentary paragraph by paragraph, a citation map, and a reading queue across venues. It was the busiest line this week, and the app can now **open a single paper straight into the window that is already running**.",
-      image: "/now/paperfact.jpg",
+      title: "Assistant Hub",
+      projects: ["assistant-hub"],
+      note: "I'm building a **personal command centre** that every project and tool reports into. It was the busiest line this week: **each open agent conversation now shows how full its context window is**, a line started on Codex or Antigravity resumes its own conversation, and a new event radar picks up things worth attending from a shared list of my interests.",
+      image: "/now/assistant-hub.jpg",
     },
     {
       title: "Mapetite",
       projects: ["mapetite"],
-      note: "I'm building a **browser extension that curates food places on top of Google Maps**. This week it learned to **understand what a request means and rank places by it** instead of filtering, places now nest by location from the country down, and an AI-guessed tag counts for nothing until I confirm it.",
+      note: "I'm building a **browser extension that curates food places on top of Google Maps**. This week the tag panel became keyboard-friendly, so I can **find a tag by typing** and fold the panel and condition rows with a key; ratings and a visit log have just been merged and are waiting for real-world testing.",
       image: "/now/mapetite.jpg",
     },
     {
-      title: "Assistant Hub",
-      projects: ["assistant-hub"],
-      note: "I'm building a **personal command centre** that every project and tool reports into. This week it gained a **morning news magazine** with the day's events first and papers after, an MCP server and a file viewer, and a decisions page that lists everything actually waiting on me.",
-      image: "/now/assistant-hub.jpg",
+      title: "Paperfact",
+      projects: ["paperfact"],
+      note: "I'm building **Paperfact, a desktop reader that turns any paper into a guided reading session**: AI commentary paragraph by paragraph, a citation map, and a reading queue across venues. After a heavy stretch it had a quiet week; the latest addition lets the app **open a single paper straight into the window that is already running**.",
+      image: "/now/paperfact.jpg",
     },
     {
       title: "Street KTV & Mandopop pipeline",
       projects: ["streetperformermaster", "mandpopdatapipeline", "reprise-studio"],
-      note: "I'm running a **music line from dataset to stage**: MandpopDataPipeline turns Mandarin pop into separated stems and time-aligned lyrics, Reprise Studio renders those into abstract lyric videos, and Street KTV is the gig-side app, a **performer app on Android with a live audience songbook on this site**. It was a quiet week on this line.",
+      note: "I'm running a **music line from dataset to stage**: MandpopDataPipeline turns Mandarin pop into separated stems and time-aligned lyrics, Reprise Studio renders those into abstract lyric videos, and Street KTV is the gig-side app, a **performer app on Android with a live audience songbook on this site**. Another quiet week on this line.",
       href: "/playground/street-ktv-menu",
       image: "/now/street-ktv.png",
     },
     {
       title: "This site",
-      note: "I'm keeping this site as a mount surface for the tools above. The **projects page now has a world map of every project**, lit up by this weekly summary, and activity is counted across every branch rather than only the default one.",
+      note: "I'm keeping this site as a mount surface for the tools above. The **projects page has a world map of every project**, lit up by this weekly summary; next on the list are song lyrics for the musings page and a tidier project order.",
       href: "/projects",
       image: "/now/this-site.png",
     },
     {
+      title: "Vocal restoration research",
+      note: "I'm starting a **research line on restoring degraded singing voice with diffusion models**. The survey stage is done, covering the main posterior-sampling methods, their limitations and the open problems; next I'm **picking the first experiment on real audio**.",
+    },
+    {
       title: "Windoalls & session restore",
       projects: ["windoalls", "visual-impression"],
-      note: "I'm building **Windows terminal tooling that tracks and restores AI coding sessions** across tabs, reboots and crashes. This week went into the attention lamps: **each agent is now an adapter that registers itself**, so Claude Code, Codex and Antigravity turns light a lamp on the right tab or editor window, and background runs light nothing.",
+      note: "I'm building **Windows terminal tooling that tracks and restores AI coding sessions** across tabs, reboots and crashes. This week the attention lamps got more honest: **a question I looked at but left unanswered lights its lamp again**, and a tab caught in the middle of asking keeps a single lamp instead of two.",
     },
     {
       title: "Cataract surgery video analysis",
       projects: ["cataract-vision-lab"],
-      note: "I'm running a **research line on cataract surgery video**, with a first study scoped around capsulorhexis. This week I organised a **phase-recognition workspace around Cataract-1K**: the published manual step labels with their boundary rules, a mapping back to the original phases, and a timeline comparison of the released models with my own.",
-    },
-    {
-      title: "SurgeryOCR",
-      projects: ["surgeryocr"],
-      note: "I'm maintaining an **OCR tool that reads device readouts off ophthalmic surgery video**. It now **ships its trained models** with machine-aware analysis and backend setup, and CI exercises a generated instrument panel.",
-      href: "/projects/surgeryocr",
+      note: "I'm running a **research line on cataract surgery video**, with a first study scoped around capsulorhexis. This week I laid out a **submission calendar of conference and journal deadlines through 2027** to plan the work against.",
     },
     {
       title: "Smarter AI for Romance of the Three Kingdoms XI",
       projects: ["san11-smart-ai"],
-      note: "I'm studying **how the original game AI actually decides** before building a smarter one on top. An **unattended static-research loop** now runs daily at low priority, with each finding checked by an independent read-only review; a full map of the game's legal actions is still ahead, and strategy work stays on hold until then.",
+      note: "I'm studying **how the original game AI actually decides** before building a smarter one on top. An **unattended static-research loop** runs daily at low priority, each finding checked by an independent read-only review; it has finished its first pass on city durability and moved on to the next city stat, while strategy work stays on hold.",
     },
     {
       title: "Agent CLI companions",
       projects: ["kaikou-claude", "clip-claude", "listen-claude"],
-      note: "I'm keeping **three small companions for terminal coding agents**: Kaikou for Chinese voice input, Clip for pasting screenshots where the CLI has no image paste, Listen for spoken replies. No new features this week; next for Kaikou is a **speech-recognition comparison on my own recordings**.",
+      note: "I'm keeping **three small companions for terminal coding agents**: Kaikou for Chinese voice input, Clip for pasting screenshots where the CLI has no image paste, Listen for spoken replies. This week Kaikou got a responsiveness fix that **keeps its keyboard hook clear of slow background checks**; a speech-recognition comparison on my own recordings is still next.",
       href: "/projects/kaikou-claude",
+    },
+    {
+      title: "Agent profiles & project starter",
+      note: "I'm designing a **cross-platform CLI that keeps several AI coding-agent accounts isolated from one another**, each profile with its own allowed directories and personal-data guardrails. It grows out of my shared new-project starter, which I'm also reviewing to decide what belongs in every project and what should be opt-in.",
+    },
+    {
+      title: "SurgeryOCR",
+      projects: ["surgeryocr"],
+      note: "I'm maintaining an **OCR tool that reads device readouts off ophthalmic surgery video**. It ships its trained models with machine-aware setup; **no changes this week**.",
+      href: "/projects/surgeryocr",
     },
   ] satisfies NowItem[],
 };
