@@ -1,6 +1,70 @@
 {
-  "fetchedAt": "2026-12-14T14:08:43.621Z",
+  "fetchedAt": "2026-12-21T05:42:32.613Z",
   "projects": [
+    {
+      "slug": "mapetite",
+      "title": "mapetite",
+      "tagline": "Browser extension that curates food places on top of Google Maps, synced two-way with Google saved lists.",
+      "track": "side",
+      "status": "active",
+      "repo": {
+        "owner": "puddings-world",
+        "name": "mapetite",
+        "private": true
+      },
+      "topics": [
+        "product"
+      ],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "main",
+        "pushedAt": "2026-12-20T14:18:48Z",
+        "weeklyCommits": 2,
+        "latestCommit": {
+          "sha": "a018c2b",
+          "url": "https://github.com/puddings-world/mapetite/commit/a018c2bb76201fe9cd9d4710ba375109a1e0bd8a",
+          "message": "Several areas and a food in one line; typed words replace the default search",
+          "date": "2026-12-20T14:18:45Z"
+        }
+      }
+    },
+    {
+      "slug": "visual-impression",
+      "title": "visual-impression",
+      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
+      "track": "tool",
+      "status": "active",
+      "repo": {
+        "owner": "GeniusPudding",
+        "name": "visual-impression",
+        "private": false
+      },
+      "topics": [],
+      "links": [],
+      "featured": false,
+      "activity": {
+        "stars": 0,
+        "openIssues": 0,
+        "defaultBranch": "master",
+        "pushedAt": "2026-12-17T09:25:38Z",
+        "weeklyCommits": 5,
+        "latestCommit": {
+          "sha": "87a8c8b",
+          "url": "https://github.com/GeniusPudding/visual-impression/commit/87a8c8b5da8836ec991444c50568bcace1f4c8f1",
+          "message": "0.4.14: match stored ids to shells incrementally, and say why a reading was skipped",
+          "date": "2026-12-17T09:25:04Z"
+        },
+        "latestRelease": {
+          "tag": "v0.4.5",
+          "name": "v0.4.5",
+          "date": "2026-12-04T09:01:00Z",
+          "url": "https://github.com/GeniusPudding/visual-impression/releases/tag/v0.4.5"
+        }
+      }
+    },
     {
       "slug": "paperfact",
       "title": "Paperfact",
@@ -55,7 +119,7 @@
         "openIssues": 1,
         "defaultBranch": "master",
         "pushedAt": "2026-12-13T11:19:24Z",
-        "weeklyCommits": 1,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "52a8ca8",
           "url": "https://github.com/puddings-world/Paperfact/commit/52a8ca83296febbdce98c8d25179eaed1e3713cf",
@@ -65,40 +129,6 @@
         }
       },
       "pinned": 5
-    },
-    {
-      "slug": "visual-impression",
-      "title": "visual-impression",
-      "tagline": "Restore the AI coding conversation that was running in each terminal, per project. Windows, macOS and Linux, including over Remote SSH.",
-      "track": "tool",
-      "status": "active",
-      "repo": {
-        "owner": "GeniusPudding",
-        "name": "visual-impression",
-        "private": false
-      },
-      "topics": [],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "master",
-        "pushedAt": "2026-12-10T07:34:33Z",
-        "weeklyCommits": 4,
-        "latestCommit": {
-          "sha": "31d9906",
-          "url": "https://github.com/GeniusPudding/visual-impression/commit/31d99060206a927aacdef8fabd1983f07e3813e9",
-          "message": "0.4.9: the hand-off link starts Antigravity, and its last reply is shown",
-          "date": "2026-12-10T07:34:31Z"
-        },
-        "latestRelease": {
-          "tag": "v0.4.5",
-          "name": "v0.4.5",
-          "date": "2026-12-04T09:01:00Z",
-          "url": "https://github.com/GeniusPudding/visual-impression/releases/tag/v0.4.5"
-        }
-      }
     },
     {
       "slug": "assistant-hub",
@@ -151,36 +181,6 @@
           "url": "https://github.com/GeniusPudding/puddings-personal-assistant/commit/5a54dfc0b25436266c713855c42c0538ec9a0e94",
           "message": "assistant-hub: reviews report what the background agents did; a weekly project review",
           "date": "2026-12-02T04:32:36Z"
-        }
-      }
-    },
-    {
-      "slug": "mapetite",
-      "title": "mapetite",
-      "tagline": "Browser extension that curates food places on top of Google Maps, synced two-way with Google saved lists.",
-      "track": "side",
-      "status": "active",
-      "repo": {
-        "owner": "puddings-world",
-        "name": "mapetite",
-        "private": true
-      },
-      "topics": [
-        "product"
-      ],
-      "links": [],
-      "featured": false,
-      "activity": {
-        "stars": 0,
-        "openIssues": 0,
-        "defaultBranch": "main",
-        "pushedAt": "2026-12-05T04:40:10Z",
-        "weeklyCommits": 0,
-        "latestCommit": {
-          "sha": "c0af07c",
-          "url": "https://github.com/puddings-world/mapetite/commit/c0af07c11b2622fe33e245a6db0ae3d14326645e",
-          "message": "One 在哪裡 for 至腹 and 推新",
-          "date": "2026-12-05T04:40:08Z"
         }
       }
     },
@@ -762,13 +762,13 @@
         "stars": 1,
         "openIssues": 0,
         "defaultBranch": "main",
-        "pushedAt": "2026-12-03T14:06:50Z",
-        "weeklyCommits": 0,
+        "pushedAt": "2026-12-18T17:48:50Z",
+        "weeklyCommits": 1,
         "latestCommit": {
-          "sha": "cb290a9",
-          "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/cb290a915dc6b4ce4c46461054f7f295498c8848",
-          "message": "Replace default Machine 1/2 OCR with PP-OCRv6 Tiny RGB ONNX bundle",
-          "date": "2026-12-03T14:05:48Z"
+          "sha": "3d148b7",
+          "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/3d148b7756a450aba2106c931f7c97e89a5a41ad",
+          "message": "Retrain Machine 1/2 OCR on harvested weak points and shrink crops by area",
+          "date": "2026-12-18T17:48:41Z"
         }
       }
     },
