@@ -22,24 +22,35 @@ export type NowItem = {
 };
 
 export const now = {
-  updated: "2026-11-22",
+  updated: "2026-12-21",
   items: [
-    {
-      title: "Paperfact",
-      projects: ["paperfact"],
-      note: "I'm building **Paperfact, a desktop reader that turns any paper into a guided reading session**: AI commentary paragraph by paragraph, a citation map, and a reading queue across venues. It was the busiest line this week, and the app can now **open a single paper straight into the window that is already running**.",
-      image: "/now/paperfact.jpg",
-    },
     {
       title: "Mapetite",
       projects: ["mapetite"],
-      note: "I'm building a **browser extension that curates food places on top of Google Maps**. This week it learned to **understand what a request means and rank places by it** instead of filtering, places now nest by location from the country down, and an AI-guessed tag counts for nothing until I confirm it.",
+      note: "I'm building a **browser extension that curates food places on top of Google Maps**. This week the search line learned to take **several areas and a food in one sentence**, the in-view filter now follows the map as it moves, and Google's own side pane and search dropdown get out of the way.",
       image: "/now/mapetite.jpg",
+    },
+    {
+      title: "Windoalls & session restore",
+      projects: ["windoalls", "visual-impression"],
+      note: "I'm building **terminal tooling that tracks and restores AI coding sessions** across tabs, reboots and crashes. The cross-platform restore extension shipped five releases this week: it **records the terminal arrangement without moving focus**, matches stored sessions to shells incrementally, and says why when it skips a reading.",
+    },
+    {
+      title: "SurgeryOCR",
+      projects: ["surgeryocr"],
+      note: "I'm maintaining an **OCR tool that reads device readouts off ophthalmic surgery video**. This week I **retrained the recognisers for two machine types on the cases they used to get wrong**, and tightened how the readout regions are cropped.",
+      href: "/projects/surgeryocr",
+    },
+    {
+      title: "Paperfact",
+      projects: ["paperfact"],
+      note: "I'm building **Paperfact, a desktop reader that turns any paper into a guided reading session**: AI commentary paragraph by paragraph, a citation map, and a reading queue across venues. It was a quiet week here; the latest addition lets the app **open a single paper straight into the window that is already running**.",
+      image: "/now/paperfact.jpg",
     },
     {
       title: "Assistant Hub",
       projects: ["assistant-hub"],
-      note: "I'm building a **personal command centre** that every project and tool reports into. This week it gained a **morning news magazine** with the day's events first and papers after, an MCP server and a file viewer, and a decisions page that lists everything actually waiting on me.",
+      note: "I'm building a **personal command centre** that every project and tool reports into. No new features this week; I'm living with the recent ones, **keyboard-first task lists and a dedicated workspace window** that opens beside whatever I'm working on, to see how they hold up day to day.",
       image: "/now/assistant-hub.jpg",
     },
     {
@@ -51,36 +62,33 @@ export const now = {
     },
     {
       title: "This site",
-      note: "I'm keeping this site as a mount surface for the tools above. The **projects page now has a world map of every project**, lit up by this weekly summary, and activity is counted across every branch rather than only the default one.",
+      note: "I'm keeping this site as a mount surface for the tools above. The **projects page and its world map rebuild themselves every week** from GitHub and from this summary; next up are more lyrics on the musings page and a tidier project order.",
       href: "/projects",
       image: "/now/this-site.png",
     },
     {
-      title: "Windoalls & session restore",
-      projects: ["windoalls", "visual-impression"],
-      note: "I'm building **Windows terminal tooling that tracks and restores AI coding sessions** across tabs, reboots and crashes. This week went into the attention lamps: **each agent is now an adapter that registers itself**, so Claude Code, Codex and Antigravity turns light a lamp on the right tab or editor window, and background runs light nothing.",
+      title: "Vocal restoration research",
+      note: "I'm exploring **diffusion-based restoration of degraded singing voice**. I've finished a **survey of the main posterior-sampling approaches**, their limits and the open problems; the next step is picking a first hands-on experiment on real audio.",
     },
     {
       title: "Cataract surgery video analysis",
       projects: ["cataract-vision-lab"],
-      note: "I'm running a **research line on cataract surgery video**, with a first study scoped around capsulorhexis. This week I organised a **phase-recognition workspace around Cataract-1K**: the published manual step labels with their boundary rules, a mapping back to the original phases, and a timeline comparison of the released models with my own.",
-    },
-    {
-      title: "SurgeryOCR",
-      projects: ["surgeryocr"],
-      note: "I'm maintaining an **OCR tool that reads device readouts off ophthalmic surgery video**. It now **ships its trained models** with machine-aware analysis and backend setup, and CI exercises a generated instrument panel.",
-      href: "/projects/surgeryocr",
+      note: "I'm running a **research line on cataract surgery video**, with a **first study scoped around capsulorhexis**, the step where the lens capsule is opened. Nothing new to show this week.",
     },
     {
       title: "Smarter AI for Romance of the Three Kingdoms XI",
       projects: ["san11-smart-ai"],
-      note: "I'm studying **how the original game AI actually decides** before building a smarter one on top. An **unattended static-research loop** now runs daily at low priority, with each finding checked by an independent read-only review; a full map of the game's legal actions is still ahead, and strategy work stays on hold until then.",
+      note: "I'm studying **how the original game AI actually decides** before building a smarter one on top. An **unattended static-research loop** keeps running daily at low priority, with each finding checked by an independent read-only review; a full map of the game's legal actions is still ahead, and strategy work stays on hold until then.",
     },
     {
       title: "Agent CLI companions",
       projects: ["kaikou-claude", "clip-claude", "listen-claude"],
       note: "I'm keeping **three small companions for terminal coding agents**: Kaikou for Chinese voice input, Clip for pasting screenshots where the CLI has no image paste, Listen for spoken replies. No new features this week; next for Kaikou is a **speech-recognition comparison on my own recordings**.",
       href: "/projects/kaikou-claude",
+    },
+    {
+      title: "A talk on AI agents",
+      note: "I'm preparing a **popular-science talk on AI agents, from how they work to how to use them**, for May 2027. The outline is drafted; the format and logistics are still being settled.",
     },
   ] satisfies NowItem[],
 };
