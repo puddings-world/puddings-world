@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:42:32.613Z",
+  "fetchedAt": "2026-12-28T06:38:02.748Z",
   "projects": [
     {
       "slug": "mapetite",
@@ -21,13 +21,13 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "main",
-        "pushedAt": "2026-12-20T14:18:48Z",
-        "weeklyCommits": 2,
+        "pushedAt": "2026-12-25T03:39:25Z",
+        "weeklyCommits": 4,
         "latestCommit": {
-          "sha": "a018c2b",
-          "url": "https://github.com/puddings-world/mapetite/commit/a018c2bb76201fe9cd9d4710ba375109a1e0bd8a",
-          "message": "Several areas and a food in one line; typed words replace the default search",
-          "date": "2026-12-20T14:18:45Z"
+          "sha": "dc10c00",
+          "url": "https://github.com/puddings-world/mapetite/commit/dc10c00aad90cc91e90384e51f65eedc1d0a7619",
+          "message": "MCP: search by the app's rules, annotate every tool, answer mistakes with what to send",
+          "date": "2026-12-25T03:39:22Z"
         }
       }
     },
@@ -49,13 +49,13 @@
         "stars": 0,
         "openIssues": 0,
         "defaultBranch": "master",
-        "pushedAt": "2026-12-17T09:25:38Z",
-        "weeklyCommits": 5,
+        "pushedAt": "2026-12-22T03:41:23Z",
+        "weeklyCommits": 1,
         "latestCommit": {
-          "sha": "87a8c8b",
-          "url": "https://github.com/GeniusPudding/visual-impression/commit/87a8c8b5da8836ec991444c50568bcace1f4c8f1",
-          "message": "0.4.14: match stored ids to shells incrementally, and say why a reading was skipped",
-          "date": "2026-12-17T09:25:04Z"
+          "sha": "e1788a2",
+          "url": "https://github.com/GeniusPudding/visual-impression/commit/e1788a28774c467d125cf03ec426c3bcf61a4cac",
+          "message": "0.4.15: remote windows read the arrangement by themselves, and a restore no longer overwrites a reading",
+          "date": "2026-12-22T03:41:21Z"
         },
         "latestRelease": {
           "tag": "v0.4.5",
@@ -763,7 +763,7 @@
         "openIssues": 0,
         "defaultBranch": "main",
         "pushedAt": "2026-12-18T17:48:50Z",
-        "weeklyCommits": 1,
+        "weeklyCommits": 0,
         "latestCommit": {
           "sha": "3d148b7",
           "url": "https://github.com/puddingforhealth/SurgeryOCR/commit/3d148b7756a450aba2106c931f7c97e89a5a41ad",
